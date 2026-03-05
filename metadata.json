@@ -1,0 +1,7 @@
+{
+  "name": "AesthetIQ",
+  "description": "AI-Powered Personalized Hairstyle & Grooming Intelligence",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
